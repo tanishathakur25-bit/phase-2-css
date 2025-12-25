@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+}
+
+nav {
+    background-color: #004080;
+    padding: 20px;
+    height: 50px;
+    
+  
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    font-size: large;
+
+}
+
+nav ul li {
+
+    margin: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover
+{
+       color: #ffcc00;
+}
+
+/* main */
+
+.hero-section {
+    text-align: center;
+    margin: 60px auto;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    color: #004080;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+     font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #004080;
+    color: white;
+    padding: 10px;
+    bottom: 0;
+    height: 200px;
+    width: 1,500px;
+}
+footer a{
+    color: white;
+    text-decoration: none;
+}
+footer p.copyright {
+   width: 80%; 
+  margin: 0 auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+@media screen and (max-width: 768px) {
+
+    /* ===== Navbar ===== */
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    nav {
+        height: auto;          /* IMPORTANT */
+        padding: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 6px 0;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero-section {
+        margin: 30px 10px;
+        padding: 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+        height: auto;
+        width: 100%;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    footer p.copyright {
+        width: 100%;
+        font-size: 14px;
+    }
+}
+@media screen and (max-width: 768px) {
+
+    main {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+}
+
+
+
+    
+
+
+
+
+
+
+
+

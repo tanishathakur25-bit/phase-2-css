@@ -1,0 +1,59 @@
+ 
+@media (max-width: 600px) {
+  body {
+    background-color: rgb(239, 246, 245);
+  }
+}
+
+.img-box{
+   text-align: center;
+   border: 2px solid whitesmoke;
+   margin-top: 20px;
+   margin-left: 350px;
+   margin-right: 200px;
+   height: 660px;
+   background-color: white;
+   padding: 15px;
+   border-radius: 12px;
+   box-shadow: 0 0 20px rgba(212, 18, 18, 0.1);
+  width: 500px;
+
+
+}
+
+
+h1{
+  color: darkred;
+}
+
+h1:hover{
+color: red;
+transform: translateY(-5px);
+
+}
+
+
+table {
+  margin: 0 auto; 
+  text-align: center;
+  border-collapse: collapse;
+  bottom: 20px;
+  border-color: white;
+}
+
+
+button{
+  background-color: red;
+  color: whitesmoke;
+  border-radius: 15px;
+  padding-right: 10px;
+  height: 40px;
+ 
+}
+
+
+button:hover{
+  background-color: darkred;
+ 
+
+}

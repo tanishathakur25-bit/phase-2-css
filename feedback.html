@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="feedback.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="course.html">Courses</a></li>
+                 <li><a href="feedback.html" class="active">Feedback</a></li>
+                 <li><a href="grades.html">Grades</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="feedback">
+        <h1>📝 Feedback Form</h1>
+
+        <form action="#" method="post">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required >
+
+            <label for="course">Course:</label>
+            <select id="course" name="course">
+
+                <option value="">Select a course</option>
+                <option value="webdev">Web Development</option>
+                <option value="python">Python Programming</option>
+                <option value="database">Database Management</option>
+                <option value="ds">Data Structures</option>
+
+            </select>
+
+            <label for="message">Your Feedback:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your feedback here..." required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+
+    </main>
+
+   <footer>
+        <p class="copyright" > &copy;2025 Student Portal | Created by Tanisha Thakur</p>
+        <p>All Rights Reserved.</p>
+        <hr>
+        <p>Empowering Students for a Brighter Future</p>
+       <p><a href="mailto:tanisha@example.com">tanisha@example.come</a></p>
+📞+91 98765 43210 
+    
+  <p>
+                <a href="https://www.linkedin.com/" target="_blank"> <i class="fa-brands fa-linkedin"></i></a> |
+                <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github"></i></a> |
+                <a href="https://twitter.com/" target="_blank"><i class="fa-brands fa-twitter"></i> </a>
+
+            </p>
+    </footer>
+
+</body>
+</html>
